@@ -1,5 +1,5 @@
 {
-  "version": "1.12",
-  "download_url": "https://github.com/rbaminde/login_c2/releases/download/v1.12/login_c2_setup.exe",
-  "release_notes": "- OTP nao usa mais o proxy pros hosts da Microsoft (corrige o 407 no login)\n- Correcao do simplejson"
+  "version": "1.13",
+  "download_url": "https://github.com/rbaminde/login_c2/releases/download/v1.13/login_c2_setup.exe",
+  "release_notes": "- Botao 'Verificar atualizacao' com aviso\n- Corrige OTP e auto-update atras de proxy (407)\n- Correcao do simplejson"
 }
