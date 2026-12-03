@@ -1,5 +1,5 @@
 {
-  "version": "1.10",
-  "download_url": "https://github.com/rbaminde/login_c2/releases/download/v1.10/login_c2_setup.exe",
-  "release_notes": "- Login via patchright: corrige o 'Acesso negado' aleatorio\n- Usa o Chrome instalado"
+  "version": "1.11",
+  "download_url": "https://github.com/rbaminde/login_c2/releases/download/v1.11/login_c2_setup.exe",
+  "release_notes": "- Corrige crash do simplejson no login_c2\n- Login via patchright (passa a Akamai)"
 }
